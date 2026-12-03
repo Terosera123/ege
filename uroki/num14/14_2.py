@@ -6,7 +6,6 @@ def perevod(x,sys):
         x=x//sys
     for i in s:
         tsk=i+tsk
-
     return(tsk)
 
 a=[]
