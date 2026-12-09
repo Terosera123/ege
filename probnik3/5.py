@@ -7,7 +7,7 @@ for n in range(100000):
     else:
         bin_n = "1" + bin_n + "00"
     r=int(bin_n,2)
-    if r < 100:
+    if r < 1000:
         a.append(n)
 
 print(max(a))
