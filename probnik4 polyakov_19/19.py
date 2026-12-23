@@ -14,3 +14,5 @@ for i in range(1000):
     if i>=124:
         if f(i,1)==1:
             print(i)
+
+#10
