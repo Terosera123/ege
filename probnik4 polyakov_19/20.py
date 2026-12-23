@@ -18,4 +18,4 @@ for i in range(124,1000):
 print(a)
 print(sum(a))
 
-#747
+#251
