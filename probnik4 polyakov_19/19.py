@@ -1,7 +1,7 @@
 def f(x,h):
-    if x<123 and h==3:
+    if x<=123 and h==3:
         return 1
-    if x<123 and h!=3:
+    if x<=123 and h!=3:
         return 0
     if x>123 and h==3:
         return 0
@@ -10,6 +10,7 @@ def f(x,h):
             return f(x-3,h+1) or f(x-5,h+1) or f(x//2,h+1)
         else:
             return f(x-3,h+1) or f(x-5,h+1) or f(x//2,h+1)
-for i in range(10000):
+for i in range(1000):
     if i>=124:
-        print
+        if f(i,1)==1:
+            print(i)
