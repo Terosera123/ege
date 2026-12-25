@@ -16,3 +16,5 @@ idx=dicou.index(maxx)
 print(maxx, nums[idx])
 
 #720720
+
+#https://3.shkolkovo.online/catalog/4450/13990
